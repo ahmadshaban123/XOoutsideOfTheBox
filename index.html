@@ -3,39 +3,100 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>XO OUTSIDE THE BOX - בית</title>
-<meta name="description" content="XO OUTSIDE THE BOX - משחקים לילדים ולתינוקות, ארנקים, מזוודות ותיקים, ציוד למשרד ולבית הספר. בענה.">
+<title>XO OUTSIDE THE BOX</title>
+<meta name="description" content="XO OUTSIDE THE BOX, חנות משחקים בבענה: מאות משחקים וצעצועים עם תמונות, חיפוש חכם וסרטונים. הזמנה בוואטסאפ.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="XO OUTSIDE THE BOX">
+<meta property="og:description" content="מאות משחקים וצעצועים, בוחרים באתר ומזמינים בוואטסאפ.">
+<link rel="alternate" hreflang="he" href="?lang=he">
+<link rel="alternate" hreflang="ar" href="?lang=ar">
+<link rel="alternate" hreflang="en" href="?lang=en">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&display=swap">
+<link rel="preload" href="fonts/rubik-hebrew-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip" href="#catalog" data-t="skip">דילוג לקטלוג</a>
+<p class="announce" id="announce" hidden></p>
+<div class="strip"><div class="wrap"><div class="langs" id="langs" role="group" data-t-aria-label="language"></div></div></div>
 <header class="top"><div class="wrap bar">
-<a class="logo" href="index.html" dir="ltr"><img src="images/favicon.svg" alt="">XO OUTSIDE THE BOX</a>
-<button class="menu-btn" type="button" aria-label="תפריט" aria-expanded="false">☰</button>
-<nav><a href="index.html" aria-current="page">בית</a><a href="services.html">המחלקות</a><a href="about.html">אודות</a><a href="choose.html">למה אנחנו</a><a href="team.html">צוות</a><a href="contact.html">הזמנה</a></nav>
+<a class="logo" href="#home" dir="ltr"><i class="x"></i><i class="o"></i><span>OUTSIDE THE BOX</span></a>
+<form class="find" id="search" role="search">
+<input id="q" type="search" data-t-placeholder="placeholder" data-t-aria-label="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug">
+<button type="submit" data-t-aria-label="search"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+<div class="sug" id="sug" hidden></div>
+</form>
+<nav id="nav"><a href="#catalog" data-t="catalog"></a><a href="#about" data-t="navAbout"></a><a href="#order" data-t="navContact"></a></nav>
+<button class="mine" type="button" data-open-order><span data-t="myList"></span> <b class="count">0</b></button>
+<button class="menu-btn" id="menu" type="button" data-t-aria-label="menu" aria-expanded="false"><i></i><i></i></button>
 </div></header>
-<main><section class="hero"><div class="wrap two">
-<div><h1><bdi>XO</bdi><small><bdi>OUTSIDE THE BOX</bdi></small></h1>
-<p>משחקים לילדים, תיקים ומזוודות, וכל מה שצריך למשרד ולבית הספר. הכול במקום אחד.</p>
-<a class="btn" href="contact.html">להזמנה ←</a></div>
-<img src="images/hero.svg" alt="דובי, קוביות, טיל וצעצועים נוספים"></div></section><section class="pad"><div class="wrap"><h2 class="title"><span>המחלקות</span> ★ <b>שלנו</b></h2>
-<p class="lead">3 עולמות, 9 מחלקות.</p><h3 class="group">משחקי ילדים</h3><div class="grid"><article class="card"><img src="images/bike.svg" alt=""><h4>משחקי תנועה</h4><p>אופניים, אופניים חשמליים, טניס ועוד.</p><a class="wa" data-text="שלום, אשמח לפרטים על משחקי תנועה" href="contact.html?cat=משחקי תנועה">להזמנה</a></article><article class="card"><img src="images/drone.svg" alt=""><h4>משחקים על שלט</h4><p>מכוניות, רחפנים, דחפורים ועוד.</p><a class="wa" data-text="שלום, אשמח לפרטים על משחקים על שלט" href="contact.html?cat=משחקים על שלט">להזמנה</a></article><article class="card"><img src="images/kitchen.svg" alt=""><h4>משחקי בנות</h4><p>כלי מטבח, בובות, דובים ועוד.</p><a class="wa" data-text="שלום, אשמח לפרטים על משחקי בנות" href="contact.html?cat=משחקי בנות">להזמנה</a></article></div><h3 class="group">ארנקים, מזוודות ותיקים</h3><div class="grid"><article class="card"><img src="images/wallet.svg" alt=""><h4>ארנקים</h4><p>ארנקים במגוון צבעים וסגנונות.</p><a class="wa" data-text="שלום, אשמח לפרטים על ארנקים" href="contact.html?cat=ארנקים">להזמנה</a></article><article class="card"><img src="images/suitcase.svg" alt=""><h4>מזוודות</h4><p>מזוודות לטיולים ולנסיעות.</p><a class="wa" data-text="שלום, אשמח לפרטים על מזוודות" href="contact.html?cat=מזוודות">להזמנה</a></article><article class="card"><img src="images/bag.svg" alt=""><h4>תיקים</h4><p>תיקים לכל יום ולכל מטרה.</p><a class="wa" data-text="שלום, אשמח לפרטים על תיקים" href="contact.html?cat=תיקים">להזמנה</a></article></div><h3 class="group">משרד, בית ספר ולמידה</h3><div class="grid"><article class="card"><img src="images/laptop.svg" alt=""><h4>ציוד למשרד</h4><p>ריהוט, כיסאות משרד, מחשבים ניידים, עטים ועוד.</p><a class="wa" data-text="שלום, אשמח לפרטים על ציוד למשרד" href="contact.html?cat=ציוד למשרד">להזמנה</a></article><article class="card"><img src="images/school.svg" alt=""><h4>ציוד לבית הספר</h4><p>מחברות, עפרונות וכל מה שצריך ללימודים.</p><a class="wa" data-text="שלום, אשמח לפרטים על ציוד לבית הספר" href="contact.html?cat=ציוד לבית הספר">להזמנה</a></article><article class="card"><img src="images/rattle.svg" alt=""><h4>תינוקות, חינוך ולמידה</h4><p>משחקים לתינוקות ומשחקי חינוך ולמידה.</p><a class="wa" data-text="שלום, אשמח לפרטים על תינוקות, חינוך ולמידה" href="contact.html?cat=תינוקות, חינוך ולמידה">להזמנה</a></article></div></div></section><section class="pad tint"><div class="wrap two">
-<img src="images/about.svg" alt="מדפים עם צעצועים"><div><h2 class="title"><span>אודות</span> ★ <b>XO OUTSIDE THE BOX</b></h2>
-<p><bdi>XO OUTSIDE THE BOX</bdi> היא חנות לכל המשפחה בבענה: לשחק, ללמוד, לעבוד ולטייל.</p>
-<p>אצלנו תמצאו:</p><ul><li><strong>משחקי ילדים:</strong> תנועה, שלט ומשחקי בנות.</li><li><strong>תיקים:</strong> ארנקים, מזוודות ותיקים.</li><li><strong>לימודים ועבודה:</strong> ציוד למשרד ולבית הספר, ומשחקי למידה ותינוקות.</li></ul><a class="btn dark" href="about.html">קראו עוד ←</a></div></div></section><section class="pad soft"><div class="wrap center"><h2 class="title"><span>למה</span> ★ <b>לבחור בנו</b></h2>
-<p class="lead">שירות אישי, עזרה בבחירת מתנה לפי גיל ותחביב, ואריזה חגיגית.</p>
-<div class="stats"><div class="stat"><strong>9</strong><span>מחלקות</span></div><div class="stat"><strong>⭐</strong><span>מתאים לכל גיל</span></div><div class="stat"><strong>🎁</strong><span>אריזת מתנה</span></div><div class="stat"><strong>💬</strong><span>ייעוץ אישי</span></div></div><img class="wide" src="images/why.svg" alt="מתנה, דובי ומכונית">
-<p><a class="btn dark wa" href="contact.html">שאלו אותנו בוואטסאפ</a></p></div></section><section class="pad"><div class="wrap"><h2 class="title"><span>הצוות</span> ★ <b>שלנו</b></h2><p class="lead">אנשים שאוהבים לשחק ושמחים לעזור.</p><div class="two member"><img src="images/team1.svg" alt=""><div><h3>יועצי משחקים</h3><p>עוזרים להתאים צעצוע לגיל, לתחביבים ולתקציב.</p></div></div><div class="two member"><img src="images/team2.svg" alt=""><div><h3>אריזה ומתנות</h3><p>אורזים כל מתנה יפה, עם ברכה אישית לפי בקשה.</p></div></div><div class="two member"><img src="images/team3.svg" alt=""><div><h3>הזמנות ומשלוחים</h3><p>מוודאים שההזמנה מוכנה לאיסוף או למשלוח.</p></div></div><div class="two member"><img src="images/team4.svg" alt=""><div><h3>שירות לקוחות</h3><p>מענה לשאלות, החלפות ועזרה גם אחרי הקנייה.</p></div></div></div></section><section class="news"><div class="wrap center"><h2>עדכונים ומבצעים</h2><p>שלחו לנו הודעה בוואטסאפ ושאלו על מוצרים ומבצעים.</p><a class="btn wa" data-text="שלום, אשמח לשמוע על מבצעים" href="contact.html">שלחו הודעה</a></div></section><section class="contact pad"><div class="wrap"><h2 class="title"><span>צור</span> ★ <b>הזמנה</b></h2>
-<div class="details"><span data-cfg="area"></span><a data-cfg="phone"></a><a data-cfg="email"></a></div>
-<div class="two top-align"><form class="send" data-subject="הזמנה חדשה מהאתר">
-<input name="name" placeholder="שם" aria-label="שם" required><input type="email" name="email" placeholder="אימייל" aria-label="אימייל" required>
-<input type="tel" name="phone" placeholder="מספר טלפון" aria-label="מספר טלפון" required>
-<textarea name="order" rows="5" aria-label="פרטי ההזמנה" placeholder="מה תרצו להזמין? לדוגמה: מזוודה בינונית, או מתנה לילד בן 5" required></textarea>
-<button>שליחה בוואטסאפ</button><p class="msg" role="status"></p></form>
-<div><iframe id="map" title="מפה" loading="lazy"></iframe><div class="social"><a data-cfg="instagram">אינסטגרם</a><a data-cfg="facebook">פייסבוק</a></div></div></div></div></section></main>
-<footer><p>© 2026 XO OUTSIDE THE BOX. כל הזכויות שמורות.</p></footer>
-<script src="js/config.js"></script>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="words"><h1 id="heroTitle"></h1><p id="heroText"></p>
+<div class="acts"><a class="btn" href="#catalog" data-t="allGames"></a><a class="btn line wa" href="#order" data-wa="giftMsg" data-t="giftHelp"></a></div></div>
+<figure class="film"><video id="film" src="media/opening.mp4" poster="media/opening.jpg" width="1080" height="1080" muted loop playsinline autoplay data-t-aria-label="filmLabel"></video>
+<button type="button" id="filmBtn" ></button><figcaption id="cap" aria-hidden="true"></figcaption></figure>
+</div></section>
+
+<section class="promise" data-t-aria-label="service"><div class="wrap">
+<p><b data-t="p1"></b><span data-t="p1t"></span></p><p><b data-t="p2"></b><span data-t="p2t"></span></p><p><b data-t="p3"></b><span data-t="p3t"></span></p><p><b data-t="p4"></b><span data-t="p4t"></span></p>
+</div></section>
+
+<section class="depts" id="departments"><div class="wrap">
+<h2 data-t="byDept"></h2>
+<div class="tiles" id="tiles"></div>
+<div class="also"><h3 data-t="also"></h3><ul id="also"></ul></div>
+</div></section>
+
+<section class="picks" id="picks"><div class="wrap"><h2 data-t="picks"></h2><div class="rail" id="rail"></div></div></section>
+
+<section class="catalog" id="catalog"><div class="wrap">
+<h2 id="ctitle"></h2>
+<div class="shop">
+<aside><div class="chips" id="chips" role="group" data-t-aria-label="depts"></div>
+<div class="toggles"><label><input type="checkbox" id="fVideo"><span data-t="fVideo"></span></label><label id="fSaleL"><input type="checkbox" id="fSale"><span data-t="fSale"></span></label><label id="fStockL"><input type="checkbox" id="fStock"><span data-t="fStock"></span></label></div></aside>
+<div>
+<div class="head"><p class="found" id="found" role="status"></p><label class="pick"><span class="sr" data-t="sort"></span><select id="sort"><option value="" data-t="s0"></option><option value="low" data-t="sLow"></option><option value="high" data-t="sHigh"></option><option value="new" data-t="sNew"></option><option value="name" data-t="sName"></option></select></label></div>
+<div class="similar" id="similar" hidden></div>
+<div class="grid" id="grid"></div>
+<p class="more"><button class="btn" id="more" type="button" data-t="more"></button></p>
+</div></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap two">
+<div><h2 data-t="aboutH"></h2>
+<p data-t="aboutP"></p>
+<ul class="why"><li><b data-t="w1"></b><span data-t="w1t"></span></li><li><b data-t="w2"></b><span data-t="w2t"></span></li><li><b data-t="w3"></b><span data-t="w3t"></span></li></ul></div>
+<div class="play"><div class="board" id="board" data-t-aria-label="xoBoard"></div>
+<p class="say"><span id="say" role="status"></span> <button type="button" id="again" data-t="xoAgain"></button></p></div>
+</div></section>
+
+<section class="order" id="order"><div class="wrap two">
+<div><h2 data-t="orderH"></h2>
+<div class="list" id="list"></div>
+<form id="form">
+<label for="name"><span data-t="name"></span><input id="name" name="name" autocomplete="name" required></label>
+<label for="phone"><span data-t="phone"></span><input id="phone" name="phone" type="tel" autocomplete="tel" dir="ltr" required></label>
+<label for="note" class="full"><span data-t="note"></span><textarea id="note" name="note" rows="3" data-t-placeholder="noteEx"></textarea></label>
+<button class="btn full" data-t="send"></button>
+<p class="full msg" id="msg" role="status"></p>
+</form></div>
+<div class="visit"><h2 data-t="visit"></h2>
+<p data-cfg="area"></p><p data-cfg="hours"></p><p><a data-cfg="phone" dir="ltr"></a></p><p><a data-cfg="email" dir="ltr"></a></p>
+<p class="social"><a data-cfg="instagram" data-t="instagram"></a><a data-cfg="facebook" data-t="facebook"></a></p>
+<iframe id="map" data-t-title="map" loading="lazy"></iframe>
+<a class="btn line" id="maplink" target="_blank" rel="noopener" data-t="navigate"></a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p data-t="rights"></p><p data-t="brands"></p><p><a href="admin.html" id="adminLink" data-t="admin"></a></p></div></footer>
+
+<button class="float" type="button" data-open-order hidden><span data-t="toOrder"></span> <b class="count">0</b></button>
+<dialog id="dlg" aria-labelledby="dname"></dialog>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/search.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

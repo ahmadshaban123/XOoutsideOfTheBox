@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ניהול החנות</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin">
+<section class="gate" id="gate"><form id="login">
+<div class="logo" dir="ltr"><i class="x"></i><i class="o"></i><span>OUTSIDE THE BOX</span></div>
+<h1 id="gTitle">כניסת מנהל</h1><p id="gText"></p>
+<label id="codeL" hidden>קוד התקנה<input id="code" autocomplete="off" dir="ltr"></label>
+<label id="passL">סיסמה<input id="pass" type="password" autocomplete="current-password" dir="ltr"></label>
+<label class="ck" id="stayL" hidden><input type="checkbox" id="stay">להישאר מחובר במכשיר הזה</label>
+<button class="btn" id="gBtn">כניסה</button><p class="err" id="gErr" role="alert"></p>
+<details id="ghHelp" hidden><summary>איך יוצרים קוד?</summary><ol><li>נכנסים ל־<a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">יצירת קוד ב־GitHub</a> עם החשבון של המאגר.</li><li>ב־Token name כותבים XO admin, וב־Expiration בוחרים תוקף.</li><li>ב־Repository access בוחרים Only select repositories, ואז את <bdi>XOoutsideOfTheBox</bdi>.</li><li>ב־Permissions מוסיפים Contents עם Read and write.</li><li>לוחצים Generate token ומעתיקים את הקוד לכאן.</li></ol><p>לא שולחים את הקוד לאף אחד. מי שיש לו אותו יכול לשנות את האתר.</p></details>
+</form></section>
+<div id="app" hidden>
+<header class="abar"><div class="logo" dir="ltr"><i class="x"></i><i class="o"></i></div><h1>ניהול החנות</h1>
+<div class="tabs" role="tablist"><button data-tab="products" aria-selected="true">מוצרים</button><button data-tab="cats">מחלקות</button><button data-tab="words">מילים דומות</button><button data-tab="shop">פרטי החנות</button></div>
+<a class="lk" href="index.html" id="toSite">לאתר</a><button class="lk" id="logout">יציאה</button></header>
+<p class="mode" id="mode" hidden></p>
+<main>
+<div data-panel="products">
+<div class="stats" id="stats"></div>
+<div class="tbar"><input id="aq" type="search" placeholder="חיפוש מוצר" aria-label="חיפוש מוצר"><select id="acat" aria-label="מחלקה"></select><select id="aflag" aria-label="סינון"><option value="">כל המוצרים</option><option value="noprice">בלי מחיר</option><option value="out">אזלו</option><option value="sale">במבצע</option><option value="featured">בחירת החנות</option><option value="hidden">מוסתרים</option></select><button class="btn" id="add">מוצר חדש</button></div>
+<div class="bulk"><button class="lk" id="csvOut">הורדת רשימת מחירים (CSV)</button><label class="lk">העלאת רשימת מחירים<input id="csvIn" type="file" accept=".csv,text/csv" hidden></label><button class="lk" id="pct">שינוי מחירים באחוזים</button></div>
+<div class="rows" id="rows"></div><p class="more"><button class="btn line" id="amore">עוד מוצרים</button></p></div>
+<div data-panel="cats" hidden><h2>מחלקות</h2><p class="hint">הסדר כאן הוא הסדר באתר. מחלקה ריקה לא מוצגת ללקוחות.</p><div id="clist"></div><button class="btn line" id="cadd">מחלקה חדשה</button></div>
+<div data-panel="words" hidden><h2>מילים דומות בחיפוש</h2><p class="hint">כל שורה היא קבוצה, עם פסיקים בין המילים. מי שמחפש מילה אחת יקבל גם את המוצרים של כל האחרות. אפשר עברית, ערבית, אנגלית ושגיאות נפוצות.</p><textarea id="syn" rows="22" aria-label="קבוצות של מילים דומות"></textarea>
+<label>בדיקה: מה הלקוח ימצא?<input id="test" type="search" placeholder="כתבו מילת חיפוש"></label><div id="testOut" class="hint"></div></div>
+<div data-panel="shop" hidden><h2>פרטי החנות</h2><div class="fgrid" id="sform"></div>
+<div id="pwbox"><h2>החלפת סיסמה</h2><form id="pw" class="fgrid"><label>סיסמה נוכחית<input id="pwOld" type="password" autocomplete="current-password" dir="ltr"></label><label>סיסמה חדשה, 10 תווים לפחות<input id="pwNew" type="password" autocomplete="new-password" dir="ltr"></label><button class="btn line">החלפה</button></form></div></div>
+</main>
+<div class="savebar" id="savebar" hidden><span id="dirty">יש שינויים שלא נשמרו</span><button class="lk" id="undo">ביטול השינויים</button><button class="btn" id="save">שמירה ופרסום</button></div>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<dialog id="ed"></dialog>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/search.js"></script>
+<script src="js/github.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
